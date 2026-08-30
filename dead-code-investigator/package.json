@@ -1,0 +1,29 @@
+{
+  "name": "dead-code-investigator",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI tool that scans JavaScript/TypeScript projects and reports unused (dead) functions, classes, variables, and imports.",
+  "type": "module",
+  "bin": {
+    "dead-code-investigator": "./src/index.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/parser.test.js"
+  },
+  "keywords": [
+    "dead-code",
+    "analyzer",
+    "zero-dependency",
+    "unused-code",
+    "javascript",
+    "typescript",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
